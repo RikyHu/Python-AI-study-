@@ -1,0 +1,2 @@
+NEW_FILE_CODE
+streamlit>=1.30.0
